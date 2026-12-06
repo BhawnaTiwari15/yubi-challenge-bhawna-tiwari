@@ -2,7 +2,7 @@
 **Candidate Name:** Bhawna Tiwari
 **Institution & Roll Identifier:** VIT Bhopal | 23BAI10263
 **GitHub Repository Link:** https://github.com/BhawnaTiwari15/yubi-challenge-bhawna-tiwari
-**Target Commit Hash:** <SHA>
+**Target Commit Hash:** da77566df31dcc4d42353f1d98f2b9d24ba06965
 
 ## 1. Problem Definition
 Turn a term sheet plus a yield or clean-price quote into cash flows, accrued, clean/dirty price, yield and risk, deterministically and fast. Correctness lives in the conventions. Yubi sells Indian corporate bonds, so SEBI rules are first-class. "Price elasticity of demand" is ambiguous here, so both readings are implemented: price sensitivity to yield (duration, convexity, DV01, elasticity) and size-dependent executable price (market impact → demand elasticity).
